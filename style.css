@@ -7,7 +7,7 @@ body{
     background-repeat: no-repeat;
     margin: 0%;
     width: 100%;
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -20,11 +20,10 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: var(--card-dark);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 16px;
+    border-radius: 25px;
     box-shadow: 0 9px 32px 0 rgba(0, 0, 0, 0.16);
     width: 90%;
     max-width: 500px;
@@ -34,9 +33,55 @@ body{
     overflow: scroll;
     scrollbar-width: none;
 }
+.type{
+    width: 90%;
+    height: 60px;
+    margin: 10px;
+    display: flex;
+    gap: 8px;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); 
+    border: 1px solid rgba(255, 255, 255, 0.25); 
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.1); 
+    border-radius: 9999px;
+    cursor: text;
+    font-family: "Open Sans", sans-serif;
+}
+
+.type input {
+    width: 70%;
+    background: none;
+    border: none;
+    outline: none;
+    
+}
+
+.type input::placeholder {
+    font-family: ;
+    font-size: 15px;
+    font-family: "Open Sans", sans-serif;
+}
+
+.type button {
+     background-color: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); 
+    border: 1px solid rgba(255, 255, 255, 0.25); 
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.1); 
+    border-radius: 25px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
 
 .city{
-    margin-top: 30px;
     font-family: "Open Sans", sans-serif;
     font-size: 30px;
 }
