@@ -8,22 +8,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>weather_app</title>
 </head>
-<body>
+<body id="body">
         <div class="card">
             <div class="type">
-                <input type="text" placeholder="search city">
-                <button>
+                <input id="searchbar" type="text" placeholder="search city">
+                <button id="btn">
                     <span class="material-symbols-outlined">
                         search
                     </span>
                 </button>
             </div>
-            <h1 class="city">TOKYO</h1>
+            <h1 id="city" class="city"></h1>
             <div class="temp">
                 <span class="material-symbols-outlined weather-icon">
                 sunny
                 </span>
-                 <h1>26</h1>
+                 <h1 id="temp" >26</h1>
+                 <h4 id="feelslike"></h4>
              </div>
         <div class="weatherinfo">
         <div class="windspeed">
@@ -40,6 +41,7 @@
         </div>
         </div>
         </div>
-        
+    
+        <script src="script.js"></script>        
 </body>
 </html>
